@@ -1,6 +1,6 @@
-[Bathroom detail](Bathroom)
+[Bathroom detail](Bathroom){:target="_blank"}
 
-[Kitchen detail](Kitchen)
+[Kitchen detail](Kitchen){:target="_blank"}
 
 ***
 
