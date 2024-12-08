@@ -18,5 +18,13 @@ Bosch slimline dishwasher
 
 https://www.johnlewis.com/browse/electricals/dishwashers/bosch/size=slimline/_/N-adoZ1z13z3zZ1z0rni3
 
+***
+
+IKEA Cabinets
+
+Sink with drawers https://www.ikea.com/gb/en/p/metod-maximera-base-cab-f-sink-3-fronts-2-drawers-white-vallstena-white-s69506974/#content
+
+
+
 
 
