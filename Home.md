@@ -1,7 +1,7 @@
 
-Kitchen detail (Kitchen.md)
+[Kitchen detail] (Kitchen.md)
 
-Bathroom detail (Bathroom.md)
+[Bathroom detail] (Bathroom.md)
 
 ***
 
