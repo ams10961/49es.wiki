@@ -16,3 +16,7 @@ Shower trays
 https://www.heatandplumb.com/acatalog/akw-braddan-shower-tray-16531w
 
 https://www.mobilitydepot.co.uk/EASA/Shower%20Trays/Low%20and%20Level%20access%20shower%20trays/ACCESS%20low%20profile%20shower%20trays.htm
+
+****
+
+https://liveinplacedesigns.com/handicap-bathroom-layout-tips/
