@@ -4,9 +4,9 @@ K01122024-1 https://app.sketchup.com/share/tc/europe/x3vkYRxvRnU?stoken=P1keKUY5
 
 ***
 
-Sinks
+Compact Sinks
 
-https://www.amazon.co.uk/Blanco-525110-Lemis-Kitchen-Sink/dp/B07H9BYFFL
+60cm BLANCO 525110 LEMIS XL 6 S-IF Compact https://www.amazon.co.uk/Blanco-525110-Lemis-Kitchen-Sink/dp/B07H9BYFFL
 
 https://www.amazon.co.uk/Blanco-516524-Stainless-Kitchen-Reversible/dp/B00AMXJ9G6
 
