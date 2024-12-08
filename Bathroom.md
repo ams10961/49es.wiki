@@ -14,3 +14,7 @@ Shower door handle https://pro.hansgrohe.com/articledetail-axor-universal-softsq
 Shower trays
 
 https://www.wetroomsdirect.net/impey-slimline-shower-tray.html
+
+https://www.heatandplumb.com/acatalog/akw-braddan-shower-tray-16531w
+
+https://www.mobilitydepot.co.uk/EASA/Shower%20Trays/Low%20and%20Level%20access%20shower%20trays/ACCESS%20low%20profile%20shower%20trays.htm
