@@ -2,6 +2,30 @@ Welcome to the 49es wiki!
 
 Suppliers
 
+***
+
+Builders
+
+http://www.greatercambridgeconstruction.co.uk/
+
+Greater Cambridge Construction Limited, Church Lane, Papworth Everard, Cambridge, CB23 3QN
+
+Accounts: 07785 551224
+
+Sales: 07947 316 104
+
+Paul +44 7785 551 224
+
+***
+
 Howdens
 
-Easy 
+https://www.howdens.com/help-and-advice/buying-guides/kitchen-buying-guides
+
+Carolyn nuffield@howdens.com
+
+Units 7-10, Nuffield Close, Cambridge, CB4 1SS, 01223 791300
+
+***
+
+https://www.easybathrooms.com/bathrooms/cambridge
