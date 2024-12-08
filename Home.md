@@ -1,6 +1,7 @@
-Welcome to the 49es wiki!
 
-Suppliers
+Kitchen detail (Kitchen.md)
+
+Bathroom detail (Bathroom.md)
 
 ***
 
