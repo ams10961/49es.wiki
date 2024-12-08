@@ -1,8 +1,6 @@
-[Bathroom](https://github.com/ams10961/49es/wiki/Bathroom)
+[Bathroom detail](Bathroom)
 
 [Kitchen detail](Kitchen)
-
-[Bathroom detail](Bathroom)
 
 ***
 
