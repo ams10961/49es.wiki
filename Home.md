@@ -1,7 +1,8 @@
+[Bathroom](https://github.com/ams10961/49es/wiki/Bathroom)
 
-[Kitchen detail] (Kitchen.md)
+[Kitchen detail](Kitchen.md)
 
-[Bathroom detail] (Bathroom.md)
+[Bathroom detail](Bathroom.md)
 
 ***
 
