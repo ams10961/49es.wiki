@@ -14,5 +14,9 @@ Compact Sinks
 
 ***
 
+Bosch slimline dishwasher
+
+https://www.johnlewis.com/browse/electricals/dishwashers/bosch/size=slimline/_/N-adoZ1z13z3zZ1z0rni3
+
 
 
