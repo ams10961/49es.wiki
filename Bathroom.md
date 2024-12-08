@@ -8,3 +8,9 @@ B01122024-1 https://app.sketchup.com/share/tc/europe/2FKz12VPCUI?stoken=HK9Cqq4v
 Sliding door https://www.durovinbathrooms.com/interior-sliding-doors/900mm-interior-frameless-sliding-glass-door-frosted-screen
 
 Shower door handle https://pro.hansgrohe.com/articledetail-axor-universal-softsquare-shower-door-handle-444-mm-42837000
+
+****
+
+Shower trays
+
+https://www.wetroomsdirect.net/impey-slimline-shower-tray.html
