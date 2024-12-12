@@ -1,4 +1,14 @@
-Designs
+General comments
+
+* wooden floor above polystyrene insulation over poored concrete base
+* existing wooden floor remains, except to allow shower tray to be recessed
+* gravity drainage of shower via external wall next to window
+* low profile shower tray to reduce step into shower as far as possible
+* only wall tiling is around the shower area, otherwise wooden panelling
+* include washing machine in (or next to) bathroom space
+* optional dividing wall with pocket door 
+
+Visualisations
 
 with dividing wall: B01122024-1 https://app.sketchup.com/share/tc/europe/2FKz12VPCUI?stoken=HK9Cqq4vro7pws5EukTr-6y83jVEmn_9XjwZ3IR-pa4U3GnVRzX3kXRzbYLus5C9&source=web
 
