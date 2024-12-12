@@ -2,7 +2,7 @@ Designs
 
 with dividing wall: B01122024-1 https://app.sketchup.com/share/tc/europe/2FKz12VPCUI?stoken=HK9Cqq4vro7pws5EukTr-6y83jVEmn_9XjwZ3IR-pa4U3GnVRzX3kXRzbYLus5C9&source=web
 
-without dividing wall: https://app.sketchup.com/share/tc/europe/il0vznMn5pU?stoken=kaQMo-FThdHO64DScH86mEvd-auexbv7jmVXQC3mFEq-DRjYcJVKHzclRNv0S4vx&source=web
+without dividing wall: B12122024-1 https://app.sketchup.com/share/tc/europe/il0vznMn5pU?stoken=kaQMo-FThdHO64DScH86mEvd-auexbv7jmVXQC3mFEq-DRjYcJVKHzclRNv0S4vx&source=web
 
 ****
 
