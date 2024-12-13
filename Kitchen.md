@@ -20,7 +20,7 @@ https://www.johnlewis.com/browse/electricals/dishwashers/bosch/size=slimline/_/N
 
 ***
 
-IKEA Cabinets
+IKEA Cabinets for comparison
 
 60cm Sink with drawers https://www.ikea.com/gb/en/p/metod-maximera-base-cab-f-sink-3-fronts-2-drawers-white-vallstena-white-s69506974/#content
 
