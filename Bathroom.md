@@ -9,6 +9,8 @@ General comments
 * include washing machine in (or next to) bathroom space
 * for discussion: optional dividing wall with pocket door 
 
+***
+
 Visualisations
 
 with dividing wall: B01122024-1 https://app.sketchup.com/share/tc/europe/2FKz12VPCUI?stoken=HK9Cqq4vro7pws5EukTr-6y83jVEmn_9XjwZ3IR-pa4U3GnVRzX3kXRzbYLus5C9&source=web
