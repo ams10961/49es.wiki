@@ -1,10 +1,10 @@
 General comments
 
-* wooden floor above polystyrene insulation over poored concrete base
-* existing wooden floor remains, except to allow shower tray to be recessed
+* as is: wooden floor above polystyrene insulation over poored concrete base
+* existing wooden floor should largely remain, except to allow shower tray to be recessed
 * gravity drainage of shower via external wall next to window
 * low profile shower tray to reduce step into shower as far as possible
-* only wall tiling is around the shower area, otherwise wooden panelling
+* only wall tiling is around the shower area, otherwise wooden panelling or nothing.
 * include washing machine in (or next to) bathroom space
 * optional dividing wall with pocket door 
 
