@@ -34,4 +34,6 @@ pocket doors leeds https://www.pocketdoorshop.co.uk/
 
 pocket doors london https://www.thepocketdoorcompany.co.uk
 
-https://www.heritagebathrooms.com/find-a-showroom/beggs-and-partners-cambridge
+beggs (bathrooms) https://www.heritagebathrooms.com/find-a-showroom/beggs-and-partners-cambridge
+
+tiles https://www.porcelanosa.com/uk/showroom-porcelanosa-cambridge-1429/
