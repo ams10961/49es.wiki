@@ -33,3 +33,5 @@ https://www.easybathrooms.com/bathrooms/cambridge
 pocket doors leeds https://www.pocketdoorshop.co.uk/
 
 pocket doors london https://www.thepocketdoorcompany.co.uk
+
+https://www.heritagebathrooms.com/find-a-showroom/beggs-and-partners-cambridge
