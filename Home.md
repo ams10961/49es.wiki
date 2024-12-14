@@ -29,3 +29,7 @@ Units 7-10, Nuffield Close, Cambridge, CB4 1SS, 01223 791300
 ***
 
 https://www.easybathrooms.com/bathrooms/cambridge
+
+pocket doors leeds https://www.pocketdoorshop.co.uk/
+
+pocket doors london https://www.thepocketdoorcompany.co.uk
