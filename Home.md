@@ -34,7 +34,7 @@ https://www.easybathrooms.com/bathrooms/cambridge
 
 pocket doors
 
-https://www.pocketdoorshop.co.uk/view-product/Eclisse-Single-Glass-Pocket-Door-Complete-Package-100mm-Wall-Thickness
+800 x 2030 passage: https://www.pocketdoorshop.co.uk/view-product/Eclisse-Single-Glass-Pocket-Door-Complete-Package-100mm-Wall-Thickness
 
 pocket doors london https://www.thepocketdoorcompany.co.uk
 
