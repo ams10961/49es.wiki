@@ -28,6 +28,9 @@ IKEA Cabinets for comparison
 
 40cm drawers https://www.ikea.com/gb/en/p/metod-maximera-base-cab-4-frnts-4-drawers-white-vallstena-white-s79507001/
 
+***
+
+https://www.worktop-express.co.uk/oak-worktops/
 
 
 
