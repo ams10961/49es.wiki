@@ -1,13 +1,25 @@
-General comments
+General
 
-* as is: wooden floor above polystyrene insulation over poored concrete base.
-* existing wooden floor should largely remain, except to allow shower tray to be recessed.
-* gravity drainage of shower via external wall next to window.
-* height difference between bathroom floor and yard/drainage outside window.
-* low profile shower tray to reduce step into shower as far as possible.
-* only wall tiling is around the shower area, otherwise wooden panelling or plaster.
-* include washing machine in (or next to) bathroom space
-* for discussion: optional dividing wall with pocket door 
+- as is: wooden floor above polystyrene insulation over poored concrete base.
+- existing wooden floor should largely remain, except to allow shower tray to be recessed.
+- gravity drainage of shower via external wall next to window.
+- height difference between bathroom floor and yard/drainage outside window.
+- low profile shower tray to reduce step into shower as far as possible.
+- include washing machine in (or next to) bathroom space
+- room for mirror on new internal wall facing house front door
+- timed extractor fan, triggers when light on for more than 1 minute, runs-on for X minutes
+- hand holds wherever possible
+- spot lights in ceiling both sides of sliding door
+- 4 sockets by washing machine in utility area
+- water supply and drain for washing machine
+- no housing / cupboard for washing machine
+- sink shower tray as much as possible to reduce step
+- shower tray should include some sort of minimal lip to avoid flooding
+- hand holds inside shower
+- reuse kitchen worktop above cistern
+- large mirror behind sink
+- pocket door frosted, no trip element on ground
+- light switches outside bathroom to left of pocket door
 
 ***
 
