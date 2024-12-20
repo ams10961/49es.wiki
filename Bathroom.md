@@ -20,6 +20,7 @@ General
 - large mirror behind sink
 - pocket door frosted, no trip element on ground
 - light switches outside bathroom to left of pocket door
+- comfort-height toilet, floor standing. 
 
 ***
 
