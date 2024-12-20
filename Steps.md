@@ -1,6 +1,6 @@
 New Bathroom / Utility Area
 
-- remove/dispose of kitchen cabinets, retain worktops
+- remove/dispose of kitchen cabinets, retain worktops for potential use
 - remove aga, cap gas
 - confirm whether heating supply for towel rack exists
 - confirm condition of wooden floor
