@@ -1,3 +1,19 @@
+General
+
+- ideally completed early in project to allow kitchen cabinets to be installed
+- 3 x double sockets above worktop, not behind sink
+- 1 x socket just above high shelf for under-shelf lighting - operated by wall switch?
+- under worktop, sockets for fridge, dishwasher, possible induction hob
+- supply for extractor fan
+- ceiling spots - reskim required? 
+- light switch location
+- drainage should be as flush to wall as possible, exit to outer wall below kitchen window
+- supply pipes should arrive at point corresponding to shower. 
+- tiled area behind worktop to shelf height, sockets mounted on them
+- end panel to support worktop
+
+*****
+
 Visualisation
 
 K12122024-1 https://app.sketchup.com/share/tc/europe/l1TKb3H6hsk?stoken=3I07yIsCVj3QTRThhzKjMXYxWi3S7oa-pO4erKDDwNfpVqNUk66XQXLkf2uNj0oB&source=web
