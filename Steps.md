@@ -9,14 +9,15 @@ New Bathroom / Utility Area
 - replace consumer unit and provide supply and create new ring
 - implement ceiling wiring to support spots in kitchen, bath, and utility area
 - drill hole for extractor fan 
+- build internal wall, install pocket door
 - add supply / drainage pipes to the utility area
 - build housing behind toilet and sink, include cistern
 - build false wall behind utlity area 
 - tile wall to window height, including behind toilet cistern
-- build internal wall, install pocket door
-- add light swiches to new internal wall
+- add light swiches to new internal wall outside bathroom
 - install ceiling spots for bath/utility area
 - installed recessed shower tray, seal
+- provide water supply to new kitchen through wall at shower end
 - build false wall containing piping, mounting for shower at window end of shower
 - tile back-wall of shower, full height
 - install and seal shower door
