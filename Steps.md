@@ -9,7 +9,7 @@ New Bathroom / Utility Area
 - replace consumer unit and provide supply and create new ring
 - implement ceiling wiring to support spots in kitchen, bath, and utility area
 - drill hole for extractor fan 
-- add supply / drainage pipes utility area
+- add supply / drainage pipes to the utility area
 - build housing behind toilet and sink, include cistern
 - build false wall behind utlity area 
 - tile wall to window height, including behind toilet cistern
