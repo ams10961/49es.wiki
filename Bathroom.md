@@ -29,8 +29,9 @@ pocket doors london https://www.thepocketdoorcompany.co.uk
 
 beggs (bathrooms) https://www.heritagebathrooms.com/find-a-showroom/beggs-and-partners-cambridge
 
-tiles https://www.porcelanosa.com/uk/showroom-porcelanosa-cambridge-1429/
+easy bathrooms https://www.easybathrooms.com/bathrooms/cambridge
 
+porcelanosa tiles https://www.porcelanosa.com/uk/showroom-porcelanosa-cambridge-1429/
 
 ****
 
