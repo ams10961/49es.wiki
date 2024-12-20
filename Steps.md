@@ -5,7 +5,7 @@ New Bathroom / Utility Area
 - confirm whether heating supply for towel rack exists
 - confirm condition of wooden floor
 - plan new water supply and drainage layout
-- implement shower drainage via external pipe - work on concrete base?
+- implement shower gravity drainage via external pipe - work on concrete base needed?
 - replace consumer unit and provide supply and create new ring
 - implement ceiling wiring to support spots in kitchen, bath, and utility area
 - drill hole for extractor fan 
