@@ -19,9 +19,18 @@ with dividing wall: B01122024-1 https://app.sketchup.com/share/tc/europe/2FKz12V
 
 ****
 
-Sliding door https://www.durovinbathrooms.com/interior-sliding-doors/900mm-interior-frameless-sliding-glass-door-frosted-screen
+pocket doors
 
-Shower door handle https://pro.hansgrohe.com/articledetail-axor-universal-softsquare-shower-door-handle-444-mm-42837000
+800 x 2030 passage: https://www.pocketdoorshop.co.uk/view-product/Eclisse-Single-Glass-Pocket-Door-Complete-Package-100mm-Wall-Thickness
+
+pocket doors london https://www.thepocketdoorcompany.co.uk
+
+****
+
+beggs (bathrooms) https://www.heritagebathrooms.com/find-a-showroom/beggs-and-partners-cambridge
+
+tiles https://www.porcelanosa.com/uk/showroom-porcelanosa-cambridge-1429/
+
 
 ****
 
@@ -30,6 +39,13 @@ Shower trays
 https://www.heatandplumb.com/acatalog/akw-braddan-shower-tray-16531w
 
 https://www.mobilitydepot.co.uk/EASA/Shower%20Trays/Low%20and%20Level%20access%20shower%20trays/ACCESS%20low%20profile%20shower%20trays.htm
+
+****
+
+
+Sliding door https://www.durovinbathrooms.com/interior-sliding-doors/900mm-interior-frameless-sliding-glass-door-frosted-screen
+
+Shower door handle https://pro.hansgrohe.com/articledetail-axor-universal-softsquare-shower-door-handle-444-mm-42837000
 
 ****
 
