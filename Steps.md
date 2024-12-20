@@ -1,0 +1,22 @@
+sequence
+
+- rip out kitchen, dispose of aga, retain worktops
+- plan new supply and drainage layout
+- implement shower drainage via external pipe - work on concrete base?
+- implment kitchen drainage 
+- replace consumer unit and provide supply and create new ring
+- implement ceiling wiring to support spots in kitchen, bath, and utility area
+- dig channels in kitchen wall for sockets, supplies from ceiling, add light switches
+- drill holes for extractor fans in kitchen and bathroom walls
+- add supply / drainage pipes to both bathroom and utility area
+- build housing behind toilet and sink, include cistern
+- build false wall behind utlity area 
+- tile wall to window height, including behind toilet cistern
+- build internal wall, install pocket door
+- add light swiches to new internal wall
+- install ceiling spots for bath/utility area
+- installed recessed shower tray, seal
+- build false wall containing piping, mounting for shower at window end of shower
+- tile back-wall of shower, full height
+- install and seal shower door
+- add hand-holds inside shower to tiled wall
