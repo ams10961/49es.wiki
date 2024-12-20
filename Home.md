@@ -30,14 +30,3 @@ Units 7-10, Nuffield Close, Cambridge, CB4 1SS, 01223 791300
 
 https://www.easybathrooms.com/bathrooms/cambridge
 
-***
-
-pocket doors
-
-800 x 2030 passage: https://www.pocketdoorshop.co.uk/view-product/Eclisse-Single-Glass-Pocket-Door-Complete-Package-100mm-Wall-Thickness
-
-pocket doors london https://www.thepocketdoorcompany.co.uk
-
-beggs (bathrooms) https://www.heritagebathrooms.com/find-a-showroom/beggs-and-partners-cambridge
-
-tiles https://www.porcelanosa.com/uk/showroom-porcelanosa-cambridge-1429/
