@@ -26,9 +26,7 @@ General
 
 Visualisations
 
-with dividing wall: B01122024-1 https://app.sketchup.com/share/tc/europe/2FKz12VPCUI?stoken=HK9Cqq4vro7pws5EukTr-6y83jVEmn_9XjwZ3IR-pa4U3GnVRzX3kXRzbYLus5C9&source=web
-
-without dividing wall: B12122024-1 https://app.sketchup.com/share/tc/europe/il0vznMn5pU?stoken=kaQMo-FThdHO64DScH86mEvd-auexbv7jmVXQC3mFEq-DRjYcJVKHzclRNv0S4vx&source=web
+with pocket door: B23122024-1 https://app.sketchup.com/share/tc/europe/W4jIxJPpnw8?stoken=BjP4xKxPkrqfiO9RPtcQlu5WXXjKDIFymrqP83S3HB0uGZsoT-kM4qWsjKClqsLM&source=web
 
 ****
 
