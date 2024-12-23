@@ -36,7 +36,12 @@ pocket doors
 
 800 x 2030 passage: https://www.pocketdoorshop.co.uk/view-product/Eclisse-Single-Glass-Pocket-Door-Complete-Package-100mm-Wall-Thickness
 
-glass installation: https://www.youtube.com/watch?v=lGM66fq_n6A
+installation: 
+
+- build frame https://www.youtube.com/watch?v=whD1sc0_Dy8
+- hanging glass https://www.youtube.com/watch?v=lGM66fq_n6A
+- add edging https://www.youtube.com/shorts/4qeXy3xT2Sw
+
 
 pocket doors london https://www.thepocketdoorcompany.co.uk
 
