@@ -26,7 +26,9 @@ General
 
 Visualisations
 
-with pocket door: B23122024-1 https://app.sketchup.com/share/tc/europe/W4jIxJPpnw8?stoken=BjP4xKxPkrqfiO9RPtcQlu5WXXjKDIFymrqP83S3HB0uGZsoT-kM4qWsjKClqsLM&source=web
+1700x800 shower B23122024-1 https://app.sketchup.com/share/tc/europe/W4jIxJPpnw8?stoken=BjP4xKxPkrqfiO9RPtcQlu5WXXjKDIFymrqP83S3HB0uGZsoT-kM4qWsjKClqsLM&source=web
+
+1700x900 shower B25122024-1 https://app.sketchup.com/share/tc/europe/YkPUzmRVCPQ?stoken=wPayV6vFWIUcH_OLj8FTWx6VDEunaUzP4y1V6V99cQ2fSJIhu87_-jAn8wnCYzWD&source=web
 
 ****
 
