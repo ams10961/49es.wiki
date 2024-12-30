@@ -16,9 +16,7 @@ General
 
 Visualisation
 
-K12122024-1 https://app.sketchup.com/share/tc/europe/l1TKb3H6hsk?stoken=3I07yIsCVj3QTRThhzKjMXYxWi3S7oa-pO4erKDDwNfpVqNUk66XQXLkf2uNj0oB&source=web
-
-***
+K30122024-1 https://app.sketchup.com/share/tc/europe/2tzvDriNW_s?stoken=FlSIjkYvAX_phcNMxX55IJnK1GcYjDs_yo1Rx6uumm9N19XtAWYyiN4xFRtmUNT0&source=web
 
 Compact Sinks
 
