@@ -1,12 +1,12 @@
 General
 
 - 3 x double sockets above worktop, not behind sink
-- 1 x socket just above high shelf for under-shelf lighting - operated by wall switch?
-- under worktop, sockets for fridge, dishwasher, possible induction hob
-- supply for extractor fan
+- 1 x socket just above high shelf for under-shelf lighting - operated by wall switch
+- sockets under worktop for fridge, dishwasher, possible induction hob
+- supply and switch for extractor fan, to the left of garden door, above shelf
 - ceiling spots - reskim required? 
-- light switch location
-- drainage should be as flush to wall as possible, exit to outer wall below kitchen window
+- light switch location - at left end of worktop
+- drainage should be as flush to wall as possible, exit to outer wall from behind dishwasher space
 - tiled area behind worktop to shelf height, sockets mounted on them
 - end panel to support worktop
 
