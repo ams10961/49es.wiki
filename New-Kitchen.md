@@ -5,7 +5,7 @@ General
 - sockets under worktop for fridge, dishwasher, possible induction hob
 - supply and switch for extractor fan, to the left of garden door, above shelf
 - ceiling spots - reskim required? 
-- light switch location - at left end of worktop
+- light switch location - at right end of worktop by door to new bathroom.
 - drainage should be as flush to wall as possible, exit to outer wall from behind dishwasher space
 - tiled area behind worktop to shelf height, sockets mounted on them
 - end panel to support worktop
