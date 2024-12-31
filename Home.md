@@ -1,6 +1,6 @@
-[Bathroom detail](New Bathroom)
+[Bathroom detail](New-Bathroom)
 
-[Kitchen detail](New Kitchen)
+[Kitchen detail](New-Kitchen)
 
 ***
 
