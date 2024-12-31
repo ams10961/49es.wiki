@@ -11,6 +11,7 @@ General
 - end panel to support worktop
 - current 60cm Bosch fridge retained, door hinge swapped, new 45 cm dishwasher.
 - Freezer located elsewhere outside new kitchen. 
+- under-worktop cabinets contain sliding drawers, large drawer under sink for refuse. 
 
 *****
 
