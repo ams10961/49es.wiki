@@ -15,7 +15,7 @@ General
 
 *****
 
-Visualisation
+3D Visualisation based on actual dimensions
 
 K30122024-1 https://app.sketchup.com/share/tc/europe/2tzvDriNW_s?stoken=ZHpYfN3Kq0c4H1JsjcxnyJnK1GcYjDs_yo1Rx6uumm9N19XtAWYyiN4xFRtmUNT0&source=web
 
