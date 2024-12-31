@@ -9,7 +9,8 @@ General
 - drainage should be as flush to wall as possible, exit to outer wall from behind dishwasher space
 - tiled area behind worktop to shelf height, sockets mounted on them
 - end panel to support worktop
-- current Bosch fridge retained, new 45 cm dishwasher.
+- current 60cm Bosch fridge retained, door hinge swapped, new 45 cm dishwasher.
+- Freezer located elsewhere outside new kitchen. 
 
 *****
 
