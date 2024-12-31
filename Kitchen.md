@@ -28,9 +28,9 @@ Compact Sinks
 
 ***
 
-Bosch slimline dishwasher
+Bosch slimline dishwashers from JLP https://www.johnlewis.com/browse/electricals/dishwashers/bosch/size=slimline/_/N-adoZ1z13z3zZ1z0rni3
 
-https://www.johnlewis.com/browse/electricals/dishwashers/bosch/size=slimline/_/N-adoZ1z13z3zZ1z0rni3
+likely model https://www.johnlewis.com/bosch-series-2-sps2ikw01g-freestanding-dishwasher-white/p111920753
 
 ***
 
