@@ -1,6 +1,5 @@
 General
 
-- ideally completed early in project to allow kitchen cabinets to be installed
 - 3 x double sockets above worktop, not behind sink
 - 1 x socket just above high shelf for under-shelf lighting - operated by wall switch?
 - under worktop, sockets for fridge, dishwasher, possible induction hob
