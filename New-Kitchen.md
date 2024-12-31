@@ -40,7 +40,9 @@ IKEA Cabinets for comparison
 
 60cm drawers https://www.ikea.com/gb/en/p/metod-maximera-base-cb-2-frnts-2-low-1-md-1-hi-drw-white-vallstena-white-s59506960/#content
 
-40cm drawers https://www.ikea.com/gb/en/p/metod-maximera-base-cab-4-frnts-4-drawers-white-vallstena-white-s79507001/
+40cm drawers https://www.ikea.com/gb/en/p/metod-maximera-base-cb-4-frnts-2-low-3-md-drwrs-white-veddinge-white-s89104202/
+
+(or) https://www.ikea.com/gb/en/p/metod-maximera-base-cab-4-frnts-4-drawers-white-vallstena-white-s79507001/
 
 ***
 
