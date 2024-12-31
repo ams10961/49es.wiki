@@ -1,6 +1,6 @@
-[Bathroom detail](Bathroom)
+[Bathroom detail](New Bathroom)
 
-[Kitchen detail](Kitchen)
+[Kitchen detail](New Kitchen)
 
 ***
 
@@ -8,7 +8,7 @@ Builders
 
 http://www.greatercambridgeconstruction.co.uk/
 
-Greater Cambridge Construction Limited, Church Lane, Papworth Everard, Cambridge, CB23 3QN
+Greater Cambridge Construction Limited, Church Lane, Papworth Everard, Cambridge, CB23 3QNm
 
 Accounts: 07785 551224
 
