@@ -7,7 +7,6 @@ General
 - ceiling spots - reskim required? 
 - light switch location
 - drainage should be as flush to wall as possible, exit to outer wall below kitchen window
-- supply pipes should arrive at point corresponding to shower. 
 - tiled area behind worktop to shelf height, sockets mounted on them
 - end panel to support worktop
 
