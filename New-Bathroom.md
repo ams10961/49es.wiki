@@ -74,4 +74,5 @@ https://liveinplacedesigns.com/handicap-bathroom-layout-tips/
 ***
 shower doors
 
-arysto x https://www.merlynshowering.com/amfile/file/download/file/80/product/5969/
+arystox, 580 opening https://www.merlynshowering.com/amfile/file/download/file/80/product/5969/
+volante, 680 opening https://www.bathroomcity.co.uk/product/volente-sliding-shower-enclosure-1700mm-double-door
