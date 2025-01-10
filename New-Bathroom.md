@@ -81,3 +81,5 @@ volante, 680 opening https://www.bathroomcity.co.uk/product/volente-sliding-show
 ryland https://www.easybathrooms.com/ryland-sliding-shower-door-1700mm#specifications
 
 moxby https://www.easybathrooms.com/moxby-sliding-shower-door-1700mm
+
+https://bernstein-badshop.de/duschen/duschabtrennung/nische-/-duschtuer/a-26302-00000000000000000000000000026302?keyword=&device=c&network=x&gad_source=1&gclid=EAIaIQobChMI7rSs5ffqigMVj5eDBx28kCx9EAQYBSABEgJb0PD_BwE
