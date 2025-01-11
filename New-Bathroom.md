@@ -82,4 +82,4 @@ ryland https://www.easybathrooms.com/ryland-sliding-shower-door-1700mm#specifica
 
 moxby https://www.easybathrooms.com/moxby-sliding-shower-door-1700mm
 
-https://bernstein-badshop.de/duschen/duschabtrennung/nische-/-duschtuer/a-26302-00000000000000000000000000026302?keyword=&device=c&network=x&gad_source=1&gclid=EAIaIQobChMI7rSs5ffqigMVj5eDBx28kCx9EAQYBSABEgJb0PD_BwE
+https://bernstein-badshop.com/showers-gb/shower-enclosures-00000000000000000000000000000714/niche-shower-/-shower-door/a-23055
