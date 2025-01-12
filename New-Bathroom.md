@@ -83,3 +83,5 @@ ryland https://www.easybathrooms.com/ryland-sliding-shower-door-1700mm#specifica
 moxby https://www.easybathrooms.com/moxby-sliding-shower-door-1700mm
 
 https://bernstein-badshop.com/showers-gb/shower-enclosures-00000000000000000000000000000714/niche-shower-/-shower-door/a-23055
+
+https://www.hsk.de/de/de/duschkabinen/8007/Premium-Softcube/5946569976184832/Schiebetuer-2-teilig-mit-Seitenwand
