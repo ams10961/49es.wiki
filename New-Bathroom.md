@@ -85,3 +85,5 @@ moxby https://www.easybathrooms.com/moxby-sliding-shower-door-1700mm
 https://bernstein-badshop.com/showers-gb/shower-enclosures-00000000000000000000000000000714/niche-shower-/-shower-door/a-23055
 
 https://www.hsk.de/de/de/duschkabinen/8007/Premium-Softcube/5946569976184832/Schiebetuer-2-teilig-mit-Seitenwand
+
+749 https://gerabad.de/HSK/HSK-teilgerahmte-Duschabtrennung-Schiebetuer-2-teilig-Premium-Softcube-160-200-cm-Glas-Klar-hell/HK6822160-41-50
