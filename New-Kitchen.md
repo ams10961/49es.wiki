@@ -1,3 +1,9 @@
+Visualisation
+
+K30122024-1 https://app.sketchup.com/share/tc/europe/2tzvDriNW_s?stoken=ZHpYfN3Kq0c4H1JsjcxnyJnK1GcYjDs_yo1Rx6uumm9N19XtAWYyiN4xFRtmUNT0&source=web
+
+****
+
 General
 
 - 3 x double sockets above worktop, not behind sink
@@ -13,11 +19,6 @@ General
 - Freezer located elsewhere outside new kitchen. 
 - under-worktop cabinets contain sliding drawers, large drawer under sink for refuse. 
 
-****
-
-3D Visualisation based on actual dimensions
-
-K30122024-1 https://app.sketchup.com/share/tc/europe/2tzvDriNW_s?stoken=ZHpYfN3Kq0c4H1JsjcxnyJnK1GcYjDs_yo1Rx6uumm9N19XtAWYyiN4xFRtmUNT0&source=web
 
 ****
 
