@@ -1,3 +1,8 @@
+
+Visualisation
+
+1700x900 shower B14012025-1 https://app.sketchup.com/share/tc/europe/YN3wlBYg7yw?stoken=9oDiEjzFV2BTUGdFFQ1pkRuuuakO5nXylOb8T8JEBcn_zeglOC1PUWt0nYXjfsJV&source=web
+
 General
 
 - as is: wooden floor above polystyrene insulation over poored concrete base.
@@ -23,11 +28,6 @@ General
 
 ***
 
-Visualisations
-
-1700x800 shower B23122024-1 https://app.sketchup.com/share/tc/europe/W4jIxJPpnw8?stoken=BjP4xKxPkrqfiO9RPtcQlu5WXXjKDIFymrqP83S3HB0uGZsoT-kM4qWsjKClqsLM&source=web
-
-1700x900 shower B25122024-1 https://app.sketchup.com/share/tc/europe/YkPUzmRVCPQ?stoken=wPayV6vFWIUcH_OLj8FTWx6VDEunaUzP4y1V6V99cQ2fSJIhu87_-jAn8wnCYzWD&source=web
 
 ****
 
