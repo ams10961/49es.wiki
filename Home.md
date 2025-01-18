@@ -4,6 +4,8 @@ Bathroom 1700x900 shower B14012025-1 https://app.sketchup.com/share/tc/europe/YN
 
 Kitchen K30122024-1 https://app.sketchup.com/share/tc/europe/2tzvDriNW_s?stoken=ZHpYfN3Kq0c4H1JsjcxnyJnK1GcYjDs_yo1Rx6uumm9N19XtAWYyiN4xFRtmUNT0&source=web
 
+Kitchen Wall K18012025-1 https://app.sketchup.com/share/tc/europe/43PnzdDuMJc?stoken=zUj5Al1j-KbQLcCacQRBiS39b4dC99793Rxle1hSbtJ73z_I9v-WK7CrSw_XhGTn&source=web
+
 ****
 
 [Bathroom detail](New-Bathroom)
