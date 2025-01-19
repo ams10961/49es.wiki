@@ -1,8 +1,4 @@
 
-Visualisation
-
-1700x900 shower B14012025-1 https://app.sketchup.com/share/tc/europe/YN3wlBYg7yw?stoken=9oDiEjzFV2BTUGdFFQ1pkRuuuakO5nXylOb8T8JEBcn_zeglOC1PUWt0nYXjfsJV&source=web
-
 General
 
 - as is: wooden floor above polystyrene insulation over poored concrete base.
