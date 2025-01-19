@@ -16,6 +16,6 @@ From 49ES
 
 Needed
 
-* washing up bowl for storing until washing
+* washing up bowl for temporary storage of used stuff
 * rubbish bin
 * chopping board
