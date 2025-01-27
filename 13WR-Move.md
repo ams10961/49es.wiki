@@ -8,7 +8,7 @@ From 49ES
 * Cutlery, preparation knives
 * Medicines
 * Clothing
-* Towels / flannels / washing bowl
+* Towels / flannels / washing bowl / wetwipes
 * Toiletries
 * Documents
 * Comfortable chair(s)
