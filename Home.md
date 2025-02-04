@@ -20,7 +20,7 @@ Builders
 
 http://www.greatercambridgeconstruction.co.uk/
 
-Greater Cambridge Construction Limited, Church Lane, Papworth Everard, Cambridge, CB23 3QNm
+Greater Cambridge Construction Limited, Church Lane, Papworth Everard, Cambridge, CB23 3QN
 
 Accounts: 07785 551224
 
