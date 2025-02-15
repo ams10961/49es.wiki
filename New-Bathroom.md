@@ -24,6 +24,7 @@ General
 
 ***
 
+grab rails https://www.heatandplumb.com/acatalog/grab-rails
 
 ****
 
@@ -36,7 +37,6 @@ installation:
 - build frame https://www.youtube.com/watch?v=whD1sc0_Dy8
 - hanging glass https://www.youtube.com/watch?v=lGM66fq_n6A
 - add edging https://www.youtube.com/shorts/4qeXy3xT2Sw
-
 
 pocket doors london https://www.thepocketdoorcompany.co.uk
 
