@@ -15,3 +15,5 @@ https://www.which.co.uk/reviews/washing-machines?filters.type.type=Freestanding&
 
 ## induction hob
 
+Bosch PIB375FB1E 
+
