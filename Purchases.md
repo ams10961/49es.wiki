@@ -15,5 +15,5 @@ https://www.which.co.uk/reviews/washing-machines?filters.type.type=Freestanding&
 
 ## induction hob
 
-Bosch PIB375FB1E 
+Bosch PIB375FB1E  https://www.bosch-home.com/de/de/product/kochen/kochfelder/domino-kochfelder/PIB375FB1E price?
 
