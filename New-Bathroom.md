@@ -86,4 +86,10 @@ https://www.hsk.de/de/de/duschkabinen/8007/Premium-Softcube/5946569976184832/Sch
 
 ***
 
+https://www.easybathrooms.com/neptune-1200-x-500mm-heated-towel-rail-white
+
+https://www.easybathrooms.com/round-white-angled-pair-of-radiator-valves
+
+***
+
 https://www.heatandplumb.com/acatalog/Doc_M_Packs.html
