@@ -58,6 +58,16 @@ https://www.mobilitydepot.co.uk/EASA/Shower%20Trays/Low%20and%20Level%20access%2
 
 ****
 
+Merlyn Arysto X
+
+dimensions https://www.merlynshowering.com/amfile/file/download/file/80/product/5969/
+
+fitting https://www.merlynshowering.com/amfile/file/download/file/74/product/5969/
+
+
+
+****
+
 
 Sliding door https://www.durovinbathrooms.com/interior-sliding-doors/900mm-interior-frameless-sliding-glass-door-frosted-screen
 
