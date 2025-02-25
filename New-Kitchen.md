@@ -34,6 +34,8 @@ likely model https://www.johnlewis.com/bosch-series-2-sps2ikw01g-freestanding-di
 
 ***
 
+
+
 IKEA Cabinets for comparison
 
 60cm Sink with drawers https://www.ikea.com/gb/en/p/metod-maximera-base-cab-f-sink-3-fronts-2-drawers-white-vallstena-white-s69506974/#content
@@ -47,6 +49,12 @@ IKEA Cabinets for comparison
 ***
 
 https://www.worktop-express.co.uk/oak-worktops/
+
+***
+
+Indesit 60cm hob which best buy https://www.which.co.uk/reviews/hobs/indesit-is83q60ne
+
+30cm equivalent https://www.indesit.co.uk/induction-glassceramic-hob-f159214/p
 
 
 
