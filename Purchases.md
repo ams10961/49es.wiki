@@ -15,6 +15,10 @@ https://www.which.co.uk/reviews/washing-machines?filters.type.type=Freestanding&
 
 ### induction hob
 
+https://www.indesit.co.uk/induction-glassceramic-hob-f159214/p
+
+(60 cm model review) https://www.which.co.uk/reviews/hobs/indesit-is83q60ne
+
 Bosch PIB375FB1E  https://www.bosch-home.com/de/de/product/kochen/kochfelder/domino-kochfelder/PIB375FB1E price?
 
 ### sanctuary alarm
