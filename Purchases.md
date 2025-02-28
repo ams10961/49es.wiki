@@ -17,8 +17,10 @@ https://www.which.co.uk/reviews/washing-machines?filters.type.type=Freestanding&
 
 Bosch PIB375FB1E  https://www.bosch-home.com/de/de/product/kochen/kochfelder/domino-kochfelder/PIB375FB1E price?
 
-### chest freezer
+### sanctuary alarm
 
-https://www.amazon.co.uk/SIA-Freestanding-Slimline-Compact-Freezer/dp/B085QK7XZ6/
+https://www.sanctuary-supported-living.co.uk/what-we-do/technology-enabled-living/personal-alarms
+
+https://www.sanctuary-supported-living.co.uk/what-we-do/technology-enabled-living/falls-support-packages
 
 
