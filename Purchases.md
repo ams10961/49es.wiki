@@ -27,4 +27,9 @@ https://www.sanctuary-supported-living.co.uk/what-we-do/technology-enabled-livin
 
 https://www.sanctuary-supported-living.co.uk/what-we-do/technology-enabled-living/falls-support-packages
 
+###
+
+https://www.cambridgeshire.gov.uk/residents/adults/staying-independent/equipment-and-technology/technology-enabled-care#request-support-from-the-tecs-team-4-0
+
+https://www.astraline.co.uk/product/astraline-personal-alarm/
 
