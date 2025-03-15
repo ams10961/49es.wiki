@@ -106,3 +106,11 @@ https://www.easybathrooms.com/aden-round-exposed-thermostatic-bar-valve-slide-ra
 ***
 
 https://www.heatandplumb.com/acatalog/Doc_M_Packs.html
+
+****
+
+https://www.eclisse.co.uk/pages/what-is-satin-glass
+
+Cambridge Sandblasting
+
+https://morleybrothersltd.co.uk/
