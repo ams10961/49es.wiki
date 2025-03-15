@@ -33,3 +33,6 @@ https://www.cambridgeshire.gov.uk/residents/adults/staying-independent/equipment
 
 https://www.astraline.co.uk/product/astraline-personal-alarm/
 
+###
+
+freezer disposal https://forms.scambs.gov.uk/BOOKOURHAZARDOUSWASTECOLLECTIONSERVICE/launch
