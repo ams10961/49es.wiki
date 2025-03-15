@@ -36,3 +36,7 @@ https://www.astraline.co.uk/product/astraline-personal-alarm/
 ###
 
 freezer disposal https://forms.scambs.gov.uk/BOOKOURHAZARDOUSWASTECOLLECTIONSERVICE/launch
+
+###
+
+freezer https://www.amazon.co.uk/dp/B09C8R45L6/
