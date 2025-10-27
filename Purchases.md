@@ -3,6 +3,8 @@
 
 https://www.which.co.uk/reviews/microwaves?sortBy=SCORE_DESC&filters.type.type=Combi&filter.cat=mcw&filters.freestanding_or_built-in.freestanding_or_built_in=Freestanding
 
+https://www.johnlewis.com/panasonic-nn-ct55jwbpq-combination-microwave-oven-27l-white/p3519273?irclickid=0fsTLXTRCxycTh7zFWyZ4WU4UkpUkj2xnRTe1I0&irgwc=1&tmcampid=99&s_afcid=af_2197213_Content
+
 * https://www.which.co.uk/reviews/microwaves/panasonic-nnct55jwbpq#compare-prices
 * https://www.which.co.uk/reviews/microwaves/panasonic-nnct56jbbpq#compare-prices
 * https://www.which.co.uk/reviews/microwaves/samsung-mc28a5125ak#compare-prices
