@@ -42,3 +42,7 @@ freezer disposal https://forms.scambs.gov.uk/BOOKOURHAZARDOUSWASTECOLLECTIONSERV
 ###
 
 freezer https://www.amazon.co.uk/dp/B09C8R45L6/
+
+###
+
+https://www.gocompare.com/home-insurance/home-emergency-cover/
